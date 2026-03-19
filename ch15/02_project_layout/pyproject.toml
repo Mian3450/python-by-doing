@@ -1,0 +1,22 @@
+[project]
+name = "my-package"
+version = "0.1.0"
+description = "A sample project"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+my-app = "my_package.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 55
+target-version = "py312"
